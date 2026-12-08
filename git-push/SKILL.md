@@ -1,5 +1,5 @@
 ---
-name: sdd-push
+name: git-push
 description: >-
   按全局 AGENTS.md 的 Git 规则提交并推送：汇总工作区改动，用本次改动的意图写 commit message（前缀用需求目录名
   或模块名），提交后执行 `git push origin <当前分支>:dev`。当用户说"提交"、"提交修改"、"推送"、"提交并推送"、
@@ -69,7 +69,7 @@ git diff --stat                 # 已跟踪文件的改动规模
 
 ```
 20260903-1450_优化登录接口响应: 后端给 users 表补 (tenant_id, phone) 联合索引，登录查询从 1.2s 降到 40ms
-skills: 新增 sdd-push，把 AGENTS.md 的提交与推送规则固化为可复用流程
+skills: 新增 git-push，把 AGENTS.md 的提交与推送规则固化为可复用流程
 docs: SUMMARY.md 追加两条需求索引
 ```
 
